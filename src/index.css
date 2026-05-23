@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+    :root {
+        --font-heading: 'Space Grotesk', sans-serif;
+        --font-condensed: 'Barlow Condensed', sans-serif;
+        --font-body: 'Inter', sans-serif;
+        --background: 222 30% 3%;
+        --foreground: 210 20% 96%;
+        --card: 222 28% 6%;
+        --card-foreground: 210 20% 96%;
+        --popover: 222 28% 7%;
+        --popover-foreground: 210 20% 96%;
+        --primary: 0 95% 52%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 222 25% 10%;
+        --secondary-foreground: 210 15% 85%;
+        --muted: 222 25% 9%;
+        --muted-foreground: 220 12% 48%;
+        --accent: 210 100% 52%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 90% 50%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 222 22% 12%;
+        --input: 222 22% 12%;
+        --ring: 0 95% 52%;
+        --chart-1: 0 95% 52%;
+        --chart-2: 210 100% 52%;
+        --chart-3: 45 100% 55%;
+        --chart-4: 150 80% 45%;
+        --chart-5: 280 85% 60%;
+        --radius: 0.75rem;
+        --sidebar-background: 222 30% 4%;
+        --sidebar-foreground: 210 15% 88%;
+        --sidebar-primary: 0 95% 52%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 222 25% 9%;
+        --sidebar-accent-foreground: 210 15% 85%;
+        --sidebar-border: 222 22% 12%;
+        --sidebar-ring: 0 95% 52%;
+    }
+
+    .dark {
+        --background: 222 30% 3%;
+        --foreground: 210 20% 96%;
+        --card: 222 28% 6%;
+        --card-foreground: 210 20% 96%;
+        --popover: 222 28% 7%;
+        --popover-foreground: 210 20% 96%;
+        --primary: 0 95% 52%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 222 25% 10%;
+        --secondary-foreground: 210 15% 85%;
+        --muted: 222 25% 9%;
+        --muted-foreground: 220 12% 48%;
+        --accent: 210 100% 52%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 90% 50%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 222 22% 12%;
+        --input: 222 22% 12%;
+        --ring: 0 95% 52%;
+        --chart-1: 0 95% 52%;
+        --chart-2: 210 100% 52%;
+        --chart-3: 45 100% 55%;
+        --chart-4: 150 80% 45%;
+        --chart-5: 280 85% 60%;
+        --sidebar-background: 222 30% 4%;
+        --sidebar-foreground: 210 15% 88%;
+        --sidebar-primary: 0 95% 52%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 222 25% 9%;
+        --sidebar-accent-foreground: 210 15% 85%;
+        --sidebar-border: 222 22% 12%;
+        --sidebar-ring: 0 95% 52%;
+    }
+}
+
+
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
